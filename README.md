@@ -56,6 +56,10 @@
       </tr>
     </thead>
     <tbody>
+       <tr>
+        <td><a href="https://github.com/jairfg/peru-mock">peru-mock</a></td>
+        <td>Genera datos peruanos ficticios para pruebas. Es pequeño, no tiene dependencias y funciona con módulos ES. Node.js</td>
+      </tr>
       <tr>
         <td><a href="https://github.com/jairfg/saas-admin">saas-admin</a></td>
         <td>Panel interno B2B para gestionar tenants, planes y suscripciones en una plataforma multi-tenant. NestJS · CASL (RBAC) · Prisma
